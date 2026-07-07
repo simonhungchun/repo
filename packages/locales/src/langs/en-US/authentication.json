@@ -48,6 +48,10 @@
   "thirdPartyLogin": "Or continue with",
   "loginAgainTitle": "Please Log In Again",
   "loginAgainSubTitle": "Your login session has expired. Please log in again to continue.",
+  "parentOrg": "Parent Organization",
+  "parentOrgPlaceholder": "Select parent organization",
+  "emailCodeSendSuccess": "Verification code sent to email",
+  "registerSuccess": "Registration successful, please login",
   "layout": {
     "center": "Align Center",
     "alignLeft": "Align Left",

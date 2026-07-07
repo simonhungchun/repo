@@ -13,6 +13,14 @@ interface BasicUserInfo {
    */
   avatar: string;
   /**
+   * 邮箱（后端扩展字段）
+   */
+  email?: string;
+  /**
+   * 手机号（后端扩展字段）
+   */
+  phone?: string;
+  /**
    * 用户昵称
    */
   realName: string;

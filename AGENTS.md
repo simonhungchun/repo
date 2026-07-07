@@ -89,6 +89,14 @@ Each app (`web-antd`, `web-ele`, `web-naive`) follows the same pattern:
 
 Conventional commits (Angular style): `feat`, `fix`, `style`, `perf`, `refactor`, `revert`, `test`, `docs`, `chore`, `ci`, `types`, `wip`. Enforced by commitlint + czg.
 
+## 代码提交规范
+
+**重要**: 不要擅自提交代码！必须经过用户确认后才能执行 `git commit`。提交代码前需要：
+
+1. 向用户展示修改内容
+2. 等待用户明确确认
+3. 仅在用户主动发起或明确授权时才可提交
+
 ## 业务API接口文档
 
 - **Swagger文档地址**: http://gxcah.com:8077/swagger/index.html

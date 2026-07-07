@@ -48,6 +48,10 @@
   "thirdPartyLogin": "其他登录方式",
   "loginAgainTitle": "重新登录",
   "loginAgainSubTitle": "您的登录状态已过期，请重新登录以继续。",
+  "parentOrg": "上级组织",
+  "parentOrgPlaceholder": "请选择上级组织",
+  "emailCodeSendSuccess": "验证码已发送至邮箱",
+  "registerSuccess": "注册成功，请登录",
   "layout": {
     "center": "居中",
     "alignLeft": "居左",
