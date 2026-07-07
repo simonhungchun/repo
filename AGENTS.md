@@ -88,3 +88,36 @@ Each app (`web-antd`, `web-ele`, `web-naive`) follows the same pattern:
 ## Commit conventions
 
 Conventional commits (Angular style): `feat`, `fix`, `style`, `perf`, `refactor`, `revert`, `test`, `docs`, `chore`, `ci`, `types`, `wip`. Enforced by commitlint + czg.
+
+## 业务API接口文档
+
+- **Swagger文档地址**: http://gxcah.com:8077/swagger/index.html
+- **API基础路径**: `/v1`
+- **认证方式**: JWT Token（通过 `Authorize` 按钮配置）
+
+### 主要API模块
+
+| 模块                             | 说明                           |
+| -------------------------------- | ------------------------------ |
+| Login (认证)                     | 登录、注册、用户信息、退出登录 |
+| Staff (用户管理)                 | 用户CRUD、角色设置、启用禁用   |
+| Role (角色管理)                  | 角色CRUD、权限设置             |
+| Menu (菜单管理)                  | 菜单树、权限菜单               |
+| store (门店管理)                 | 门店CRUD、门店详情             |
+| Equipment (设备管理)             | 设备CRUD、设备参数             |
+| Organizationstructure (组织架构) | 组织机构CRUD                   |
+| AlarmInformation (报警信息)      | 报警详情、报警记录             |
+| RealtimeTest (实时数据)          | 设备实时数据、历史数据         |
+| OnlineDevice (在线设备)          | 设备统计、设备定位             |
+| Acceptance (验收单)              | 验收单管理                     |
+| StoreInstallation (安装管理)     | 安装信息、设备图片             |
+| Notification (通知)              | 待办事项、通知消息             |
+| Sse (SSE)                        | 实时消息推送                   |
+
+### 常用接口示例
+
+- 登录: `POST /v1/auth/login`
+- 获取用户信息: `GET /v1/auth/userinfo`
+- 获取菜单: `GET /v1/Menu2/getmenubystaff`
+- 门店列表: `POST /v1/store/Getstore`
+- 设备列表: `GET /v1/device-parameter/GetAllEquipment`
